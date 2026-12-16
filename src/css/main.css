@@ -138,13 +138,16 @@ form label {
 }
 form textarea, 
 form input[type="text"],
+form input[type="email"],
 form input[type="tel"],
 form input[type="date"]{
-    border: 1px solid #CCC;
+    /* #767676 on white is 4.5:1, so field edges are easy to see */
+    border: 1px solid #767676;
     padding: 1% 2%;
 }
 form textarea, 
 form input[type="text"],
+form input[type="email"],
 form input[type="tel"]{
     width: 96%;
 }
