@@ -1,0 +1,15 @@
+/* Titillium Web, served from this site instead of Google Fonts (SIL Open Font License) */
+@font-face {
+  font-family: 'Titillium Web';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/titillium-web-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Titillium Web';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/titillium-web-latin-700-normal.woff2') format('woff2');
+}

@@ -1,6 +1,18 @@
 <head>
 
-  <title>{{ if .IsHome }}Trestles Chiropractic | San Clemente Chiropractor{{ else }}{{.Title}} | Trestles Chiropractic{{ end }}</title>
+  {{/* List pages that paginate (Health Tips, tags): page 2+ gets its own title and canonical */}}
+  {{ $pageNum := 1 }}
+  {{ $canonical := .Permalink }}
+  {{ if or (and (eq .Kind "section") (eq .Section "post")) (in (slice "taxonomy" "taxonomyTerm" "term") .Kind) }}
+    {{ $pageNum = .Paginator.PageNumber }}
+    {{ $canonical = .Paginator.URL | absURL }}
+  {{ end }}
+  {{ $pageSuffix := cond (gt $pageNum 1) (printf " (Page %d)" $pageNum) "" }}
+
+  <title>{{ if .IsHome }}Trestles Chiropractic | San Clemente Chiropractor{{ else }}{{.Title}}{{ $pageSuffix }} | Trestles Chiropractic{{ end }}</title>
+
+  <link rel="preload" href="/fonts/titillium-web-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link href="/fonts/fonts.css" rel="stylesheet">
 
   {{ $stylesheet := .Site.Data.webpack.main }}
   {{ with $stylesheet.css }}
@@ -23,7 +35,7 @@
     {{ end }}
 
     <!-- Canonical URL -->
-    <link rel="canonical" href="{{ .Permalink }}">
+    <link rel="canonical" href="{{ $canonical }}">
 
     <base href="{{ if getenv "CONTEXT" }}{{ cond (eq "production" (getenv "CONTEXT")) (getenv "URL") (getenv "DEPLOY_PRIME_URL") }}{{ else }}{{ $.Site.BaseURL }}{{ end }}">
 
