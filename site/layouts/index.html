@@ -8,7 +8,7 @@
     <p class="subtext">Complimentary Consultation</p>
     <h2>The Ultimate Resource for Structural Correction!</h2>
     <p>A No Obligation, No Pressure, conversation with the doctor about your health.</p>
-    <a href="/contact" class="button">Schedule Now</a>
+    <a href="/contact" class="button" data-pl-track="booking">Schedule Now</a>
   </div>
 </div>
 
@@ -87,7 +87,7 @@
             <h2>Call (949) 284-6620</h2>
             <p>to schedule an appointment for a complimentary consultation at Trestles Chiropractic.</p>
 
-            <a class="button outline" href="/contact">Make an Appointment</a>
+            <a class="button outline" href="/contact" data-pl-track="booking">Make an Appointment</a>
         </div>
     </div>
 </div>
@@ -125,7 +125,8 @@
         <a class="button" href="/post/">Read All Tips</a>
     </div>
     <ul class="homepage-posts">
-      {{ range (.Paginator 3).Pages.ByPublishDate.Reverse }}
+      {{/* Newest 3 tips; a plain list, so the homepage no longer makes /page/2/ copies of itself */}}
+      {{ range first 3 (where .Site.RegularPages "Section" "post").ByPublishDate.Reverse }}
           <div class="post-row">
             {{ .Render "li"}}
           </div>
