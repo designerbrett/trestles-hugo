@@ -1,0 +1,16 @@
+{{ define "main" }}
+
+<div class="container content">
+    <div class="breadcrumbs">
+        <ol>
+            <li><a href="/">Home</a> ></li>
+            <li><a href="/services/">Services</a> ></li>
+            <li>{{ .Title }}</li>
+        </ol>
+    </div>
+	<h1>{{ .Title }}</h1>
+  {{ .Content }}
+  {{ partial "service-cta" . }}
+</div>
+
+{{ end }}
