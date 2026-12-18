@@ -2,6 +2,10 @@
 title: Testimonials
 description: "Read reviews and testimonials from patients of Dr. Ryan Anderson at Trestles Chiropractic, a structural chiropractor in San Clemente, CA."
 ---
+Our patients say it best. Here's what a few of them have shared about their care at Trestles Chiropractic.
+
+{{< placeholder >}}Add 4 to 6 recent reviews here (first name and last initial only), picked from the practice's Google reviews with patients' permission, the way the practice usually handles it. Then add a link to the practice's Google reviews page: "Read more reviews on Google". The older reviews below can stay underneath or be trimmed.{{< /placeholder >}}
+
 ## Testimonial 01
 
 <!--StartFragment-->

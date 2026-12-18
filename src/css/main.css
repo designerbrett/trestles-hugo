@@ -1070,3 +1070,21 @@ li.hours-block:before {
 	}
 }
 
+
+/* Call to action at the end of service pages */
+.service-cta {
+    margin: 48px 0;
+    padding: 32px;
+    background: #F4F4F4;
+    border-radius: 4px;
+}
+.service-cta h2 {
+    margin-top: 0;
+}
+/* Draft placeholders: must be replaced before this goes live */
+.placeholder {
+    padding: 12px 16px;
+    border: 2px dashed #B00020;
+    background: #FFF4F4;
+    color: #B00020;
+}
