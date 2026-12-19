@@ -95,6 +95,17 @@
 				"closes": {{ $s.closes }}
 			}{{ end }}
 		],
+		{{ with site.Data.practicelobby.closures }}"specialOpeningHoursSpecification": [
+			{{ range $i, $c := . }}{{ if $i }},{{ end }}
+			{
+				"@type": "OpeningHoursSpecification",
+				"name": {{ $c.label }},
+				"validFrom": {{ $c.startsOn }},
+				"validThrough": {{ $c.endsOn }},
+				"opens": {{ if $c.closed }}"00:00"{{ else }}{{ $c.opens }}{{ end }},
+				"closes": {{ if $c.closed }}"00:00"{{ else }}{{ $c.closes }}{{ end }}
+			}{{ end }}
+		],{{ end }}
 		"sameAs": [
 			"https://www.facebook.com/Drrandersonchiro",
 			"https://www.instagram.com/trestleschiropractic/",
