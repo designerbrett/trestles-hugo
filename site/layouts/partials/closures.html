@@ -1,0 +1,10 @@
+{{/* Upcoming holiday hours and closures from the Practice Lobby hub. Shows nothing when there are none. */}}
+{{ with site.Data.practicelobby.closures }}
+<div class="closures">
+  <p class="closures-title">Holiday hours</p>
+  <ul>
+    {{ range . }}<li><span class="closure-label">{{ .label }}, {{ .when }}:</span> {{ .text }}</li>
+    {{ end }}
+  </ul>
+</div>
+{{ end }}

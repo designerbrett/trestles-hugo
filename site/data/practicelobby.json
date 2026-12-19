@@ -101,5 +101,47 @@
       "opens": "09:00",
       "closes": "13:00"
     }
+  ],
+  "closures": [
+    {
+      "label": "Christmas Eve",
+      "startsOn": "2026-12-24",
+      "endsOn": "2026-12-24",
+      "opens": "09:00",
+      "closes": "14:00",
+      "closed": false,
+      "when": "Thu, Dec 24",
+      "text": "9 AM - 2 PM"
+    },
+    {
+      "label": "Christmas Day",
+      "startsOn": "2026-12-25",
+      "endsOn": "2026-12-25",
+      "opens": null,
+      "closes": null,
+      "closed": true,
+      "when": "Fri, Dec 25",
+      "text": "Closed"
+    },
+    {
+      "label": "New Year's Eve",
+      "startsOn": "2026-12-31",
+      "endsOn": "2026-12-31",
+      "opens": "09:00",
+      "closes": "14:00",
+      "closed": false,
+      "when": "Thu, Dec 31",
+      "text": "9 AM - 2 PM"
+    },
+    {
+      "label": "New Year's Day",
+      "startsOn": "2027-01-01",
+      "endsOn": "2027-01-01",
+      "opens": null,
+      "closes": null,
+      "closed": true,
+      "when": "Fri, Jan 1",
+      "text": "Closed"
+    }
   ]
 }
