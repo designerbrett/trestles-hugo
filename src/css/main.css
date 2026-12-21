@@ -1064,6 +1064,23 @@ li.hours-block:before {
 .home-locations .hours p {
 	margin: 0;
 }
+.hours .closures {
+	margin-top: 12px;
+}
+.hours .closures .closures-title {
+	font-weight: bold;
+}
+.hours .closures ul {
+	list-style: none;
+	margin: 4px 0 0;
+	padding: 0;
+}
+.hours .closures li {
+	margin: 0 0 2px;
+}
+.hours .closures .closure-label {
+	font-weight: bold;
+}
 @media only screen and (max-width: 550px) {
 	.home-locations .columns.two {
 		width: 96%;
